@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/healthy/static/css/main.786e40d2.css",
+    "main.js": "/healthy/static/js/main.4d69a56e.js",
+    "index.html": "/healthy/index.html",
+    "main.786e40d2.css.map": "/healthy/static/css/main.786e40d2.css.map",
+    "main.4d69a56e.js.map": "/healthy/static/js/main.4d69a56e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.786e40d2.css",
+    "static/js/main.4d69a56e.js"
+  ]
+}
